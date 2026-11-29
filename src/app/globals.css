@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f5f0e6;
+  --navy: #1a237e;
+}
+
+body {
+  @apply bg-cream text-navy antialiased;
+}
+
+@layer utilities {
+  .slide-border {
+    @apply border-4 border-navy rounded-2xl;
+  }
+
+  .accent-bar-left {
+    @apply border-l-4 border-claim pl-4;
+  }
+}
